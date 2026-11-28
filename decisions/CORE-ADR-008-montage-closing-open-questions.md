@@ -1,7 +1,6 @@
 # CORE-ADR-008: Монтаж: закрытие открытых вопросов
 
 **Проект:** KIP_Core
-**Статус:** см. `docs/decisions/CORE-ADR-REGISTRY.md`
 **Дата:** 04.11.2026
 **Изменяет:** ADR-004 (раздел «Открытые вопросы»)
 **Связанные документы:** `CORE-ADR-004-montage-model.md` (модель монтажа), `CORE-ADR-005-stage-model-and-boundaries.md` (стадийная модель), `docs/SPECIFICATION.md` (раздел 2, глоссарий)

@@ -1,7 +1,6 @@
 # CORE-ADR-013: Аудит справочников
 
 **Проект:** KIP_Core
-**Статус:** см. `decisions/CORE-ADR-REGISTRY.md`
 **Дата:** 13.11.2026
 **Связанные документы:** `REG-REQ-001-refs-audit.md`, `CORE-TASK-003-refs-crud.md`
 

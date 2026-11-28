@@ -1,7 +1,6 @@
 # CORE-ADR-005: Стадийная модель и границы Core
 
 **Проект:** KIP_Core
-**Статус:** см. `docs/decisions/CORE-ADR-REGISTRY.md`
 **Дата:** 04.11.2026
 **Связанные документы:** `README.md` (функции, принципы), `docs/SPECIFICATION.md` (раздел 2, раздел 3, глоссарий), `docs/decisions/CORE-ADR-002-instrument-model.md`, `CORE-ADR-003-cable-model.md`, `CORE-ADR-004-montage-model.md`, `docs/research/CORE-RSH-005-cad-modeling-principles.md`; атомарные ADR-006…008 (готовятся)
 

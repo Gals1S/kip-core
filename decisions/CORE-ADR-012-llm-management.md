@@ -1,7 +1,6 @@
 # CORE-ADR-012: Протокол управления LLM-чатами
 
 **Проект:** KIP_Core
-**Статус:** см. `decisions/CORE-ADR-REGISTRY.md`
 **Дата:** 11.11.2026
 **Связанные документы:** `research/CORE-RSH-007-llm-management.md`, `CORE-ADR-009`, `handover.md`, `handover-core.md`, `human-guide/`
 **Контракт:** KIP_Core v1.1

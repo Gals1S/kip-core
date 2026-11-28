@@ -1,7 +1,6 @@
 # CORE-ADR-014: Nullable-поля для приборов и сигналов
 
 **Проект:** KIP_Core
-**Статус:** см. `decisions/CORE-ADR-REGISTRY.md`
 **Дата:** 15.11.2026
 **Связанные документы:** `REG-REQ-006`, `CORE-ARCH-data-model.md`, `CORE-TASK-006-signals-crud.md`
 

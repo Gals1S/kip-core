@@ -1,7 +1,6 @@
 # CORE-ADR-006: Модель сигнала и переопределений
 
 **Проект:** KIP_Core
-**Статус:** см. `docs/decisions/CORE-ADR-REGISTRY.md`
 **Дата:** 04.11.2026
 **Изменяет:** ADR-002 (раздел «Данные сигнала»)
 **Связанные документы:** `CORE-ADR-002-instrument-model.md` (модель прибора), `CORE-ADR-005-stage-model-and-boundaries.md` (стадийная модель), `CORE-ADR-007-cable-model.md` (готовится, заменяет ADR-003), `docs/SPECIFICATION.md` (раздел 2, глоссарий)

@@ -1,7 +1,6 @@
 # CORE-ADR-007: Кабельная модель: сигнал и физический сегмент
 
 **Проект:** KIP_Core
-**Статус:** см. `docs/decisions/CORE-ADR-REGISTRY.md`
 **Заменяет:** ADR-003
 **Связанные документы:** `CORE-ADR-002-instrument-model.md` (модель прибора), `CORE-ADR-005-stage-model-and-boundaries.md` (стадийная модель), `CORE-ADR-006-signal-model-and-overrides.md` (модель сигнала), `docs/research/CORE-RSH-005-cad-modeling-principles.md` (исследование, раздел 3.6 — Loop и маршрутная ось), `docs/SPECIFICATION.md` (раздел 2, глоссарий)
 

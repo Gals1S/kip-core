@@ -1,7 +1,6 @@
 # CORE-ADR-010: Состав экосистемы и поток данных
 
 **Проект:** KIP_Core
-**Статус:** см. `decisions/CORE-ADR-REGISTRY.md`
 **Дата:** 08.11.2026
 **Связанные документы:** `CORE-RSH-002`, `CORE-RSH-003`,
 `CORE-RSH-004`, `CORE-RSH-005`, `CORE-ADR-005`, `CORE-ADR-007`,

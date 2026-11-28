@@ -1,7 +1,6 @@
 # CORE-ADR-009: Рабочий цикл управляющего чата Core
 
 **Проект:** KIP_Core
-**Статус:** см. `decisions/ADR-REGISTRY.md`
 **Дата:** 06.11.2026
 **Связанные документы:** `research/CORE-RSH-006-work-organization.md`,
 `handover.md` (разделы 1, 3, 4, 6)
