@@ -15,12 +15,12 @@
 
 ## 2. Документация KIP_Core
 Репозиторий проекта является публичным.
-Прочитай ключевые документы:
+Прочитай ключевые документы (инструменты `web_extractor` и `web_search` включены используй их для чтения файлов):
 - https://raw.githubusercontent.com/Gals1S/kip-core/main/CORE-SPEC.md — контракт экосистемы.
 - https://raw.githubusercontent.com/Gals1S/kip-core/main/CORE-ARCH-data-model.md — модель данных.
 - https://raw.githubusercontent.com/Gals1S/kip-core/main/CORE-CHAT-RULES.md — правила работы чатов.
 
-Если чату для выполнения задачи необходим контекст других файлов, он должен **самостоятельно** их прочитать в репозитории https://raw.githubusercontent.com/Gals1S/kip-core/main/ (инструменты `web_extractor` и `web_search`).
+Если чату для выполнения задачи необходим контекст других файлов, он должен **самостоятельно** их прочитать в репозитории https://raw.githubusercontent.com/Gals1S/kip-core/main/.
 
 ## 3. Управление контрактом
 Контракт экосистемы описан в файле `CORE-SPEC.md`. 
